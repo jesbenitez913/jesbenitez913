@@ -73,6 +73,13 @@ Coursework: Virology, Epidemiology, Biochemistry, Pathology
 - **Machine Learning Specialization** — DeepLearning.AI & Stanford Online, Andrew Ng, April 2026
 -  **Phlebotomy Certificate** — El Paso Community College, 2020
 
+### Activities
+-**Collegiate Double T** — Texas Tech Health Science Center 
+
+-**Medical Professions Organization** — The University of Texas at El Paso
+
+-**AI hackathon** — participant- The University of Texas at El Paso
+
 ### Beyond Engineering
 
 From 2009 to 2017 I was on the pre-med track: microbiology degree, research in an anthrax and TB lab, community service, and the MCAT. I shadowed pediatric surgery in Ciudad Juarez and general practice in El Paso, TX. What stayed with me is how a clinician works - you plan before you act, reason through the evidence, and stay focused on the case in front of you to reach the right diagnosis and care for the patient. That is the same discipline I use now with data: form a hypothesis, test it properly, and don't accept the first answer that looks right.
