@@ -68,9 +68,8 @@ January 2023 - July 2024 · Computer science coursework
 **B.S. Microbiology** — University of Texas at El Paso<br>
 Coursework: Virology, Epidemiology, Biochemistry, Pathology
 
-### Recognition
+### Certifications
 
-- **3rd of 45** — Codabench ML Challenge, unsupervised learning (clustering, ARI 0.83), November 2026
 - **Machine Learning Specialization** — DeepLearning.AI & Stanford Online, Andrew Ng, April 2026
 
 ### Beyond Engineering
