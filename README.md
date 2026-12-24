@@ -26,7 +26,7 @@ I'm interested in work where biology and software meet: clinical and behavioral 
 | Primary languages | Python, Java |
 | Machine learning | scikit-learn, TensorFlow, statsmodels |
 | Methods | Logistic regression, k-NN, decision trees, random forests, SVMs, k-means, cross-validation |
-| Evaluation | Balanced accuracy, ROC-AUC, confusion matrices, McNemar tests, Holm correction |
+| Evaluation | Balanced accuracy, ROC-AUC, precision/recall/specificity, Cohen's kappa, confusion matrices, odds ratios with confidence intervals, silhouette, Adjusted Rand Index |
 | Mobile | Android Studio, Flutter (learning) |
 | Tools | Git, Google Colab, JupyterLab, VS Code, Spyder, Figma, Excel |
 | Team projects | React, NestJS, PostgreSQL |
