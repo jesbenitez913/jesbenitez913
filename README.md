@@ -11,12 +11,17 @@ I'm interested in work where biology and software meet: clinical and behavioral 
 
 ### Interests
 
-- Machine learning on clinical, behavioral, and biological data
-- Honest evaluation — class imbalance, baselines, and statistical testing
-- Interpretable models, and knowing when a simple one is enough
-- Mobile and on-device ML
-- Making technical work understandable to non-technical people
-
+- **Machine learning in medicine** — using patient and clinical data to help with diagnosis, risk and
+  treatment decisions
+- **Sensors in healthcare** — reading signals from the body or the environment and turning them into
+  something a clinician or a patient can act on
+- **Mobile apps** — I build Android apps (working, not yet on Google Play), and I'm interested in
+  running models on the phone itself rather than on a server
+- **Research and lab work** — designing experiments, running them at the bench, and analysing what
+  comes out
+- **Honest evaluation** — checking whether a result holds up: the right metric for the data, a fair
+  baseline, and saying plainly where a model fails
+  
 ### Technical Background
 
 | Area | Technologies & Experience |
