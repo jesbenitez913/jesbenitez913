@@ -1,10 +1,9 @@
 <h1 align="center">Jesus Benitez</h1>
 <p align="center"><b>Machine Learning &amp; Software Engineering · Healthcare</b></p>
 
----
 ### About
 
-I'm a microbiologist turned software engineer, working on machine learning for healthcare. My background is in the lab — bacterial culturing, Western blots, ELISA — and I moved into software because I wanted to solve health problems with data instead of only at the bench.
+I'm a microbiologist turned software engineer, working on machine learning for healthcare. I spent my first years at the bench — anthrax and TB research, bacterial culturing, Western blots, ELISA — and moved into software because I wanted to work on health problems with data rather than one experiment at a time.
 
 I'm currently pursuing an M.S. in Software Engineering at the University of Texas at El Paso, with expected graduation in December 2027.
 
@@ -22,13 +21,14 @@ I'm interested in work where biology and software meet: clinical and behavioral 
 
 | Area | Technologies & Experience |
 |---|---|
-| Primary languages | Python, Java |
-| Machine learning | scikit-learn, TensorFlow, statsmodels |
-| Methods | Logistic regression, k-NN, decision trees, random forests, SVMs, k-means, cross-validation |
+| Languages | Python, Java |
+| ML libraries | scikit-learn, statsmodels, TensorFlow |
+| Methods I've applied | Logistic regression, k-means, UMAP, Gaussian mixtures, agglomerative and spectral clustering, PCA, consensus ensembles |
+| Also studied | Supervised and unsupervised learning, evaluation and overfitting, instance-based learning (k-NN), decision trees, support vector machines, naive Bayes, ensemble methods, dimensionality reduction |
 | Evaluation | Balanced accuracy, ROC-AUC, precision/recall/specificity, Cohen's kappa, confusion matrices, odds ratios with confidence intervals, silhouette, Adjusted Rand Index |
 | Mobile | Android Studio, Flutter (learning) |
 | Tools | Git, Google Colab, JupyterLab, VS Code, Spyder, Figma, Excel |
-| Team projects (teammates' work) | React, NestJS, PostgreSQL; LLM fine-tuning with LoRA, QDoRA and Q-AdaLoRA |
+| On team projects | React, NestJS, PostgreSQL; LLM fine-tuning with LoRA, QDoRA, Q-AdaLoRA |
 
 ### Projects
 
@@ -43,11 +43,12 @@ alternative appears — a sunk-cost decision. Facing the choice early gave about
 half of a two-person study comparing the classifier with eight fine-tuned cybersecurity LLMs.
 
 **[Team 2 Engineering Project Management System](https://github.com/sergiogallegos/team2_epm_system)**<br>
-Planning Manager on a 7-person team building a project-tracking web app (React, NestJS, PostgreSQL).
-I documented the sprint schedules across six milestones, wrote a share of the CRC cards the interface
-contracts were derived from, and reviewed the design and configuration-management documents against
-structured checklists — catching a CRC card for a class that did not exist, and contracts missing
-pre- or post-conditions. The system has 63 contracts, 108 test cases and 949 automated tests.
+A 7-person team delivered this project-tracking web app, with three members writing the React, NestJS
+and PostgreSQL code and the rest on planning, design documentation and quality. I was the Planning
+Manager: I documented the sprint schedules across six milestones, wrote a share of the CRC cards the
+interface contracts were derived from, and reviewed the design and configuration-management documents
+against structured checklists — catching a CRC card for a class that did not exist, and contracts
+missing pre- or post-conditions. The system has 63 contracts, 108 test cases and 949 automated tests.
 
 ### Laboratory & Life Sciences
 
@@ -85,3 +86,4 @@ I'm bilingual in English and Spanish.
 ---
 
 <p align="center"><i>El Paso, TX</i></p>
+
