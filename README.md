@@ -41,7 +41,7 @@ I'm interested in work where biology and software meet: clinical and behavioral 
 3rd of 45. Probe-feature removal, UMAP + Gaussian mixtures, and a consensus of 240 clusterings; k chosen
 by stability after the silhouette pointed to the wrong answer. Mean ARI 0.83.
 
-**Cyber Bias Detection with Machine Learning and LLMs**<br>
+**[Cyber Bias Detection with Machine Learning and LLMs](https://github.com/MuqaddamAaqilSheriff/Machine-Learning-Project-Cyber-Bias-Detection-with-Machine-Learning-and-LLMs-)**<br>
 Logistic regression predicting whether a person abandons a file download already in progress when a better
 alternative appears — a sunk-cost decision. Facing the choice early gave about 4.7x the odds of switching
 (p = 0.018). Balanced accuracy 0.65 against a majority-class baseline of 0.50, on 35 held-out people. My
@@ -76,14 +76,13 @@ Coursework: Virology, Epidemiology, Biochemistry, Pathology
 ### Certifications
 
 - **Machine Learning Specialization** — DeepLearning.AI & Stanford Online, Andrew Ng, April 2026
--  **Phlebotomy Certificate** — El Paso Community College, 2020
+- **Phlebotomy Certificate** — El Paso Community College, 2020
 
 ### Activities
--**Collegiate Double T** — Texas Tech Health Science Center 
 
--**Medical Professions Organization** — The University of Texas at El Paso
-
--**AI hackathon** — participant- The University of Texas at El Paso
+- **Collegiate Double T** — Texas Tech Health Science Center
+- **Medical Professions Organization** — The University of Texas at El Paso
+- **AI hackathon** — participant, The University of Texas at El Paso
 
 ### Beyond Engineering
 
@@ -98,4 +97,3 @@ I'm bilingual in English and Spanish.
 ---
 
 <p align="center"><i>El Paso, TX</i></p>
-
