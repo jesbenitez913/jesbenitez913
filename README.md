@@ -39,14 +39,14 @@ That background shapes how I approach data: experiments are small, noisy, and ex
 
 ### Education
 
-**M.S. Software Engineering** — University of Texas at El Paso
-In progress · Expected December 2027
+**M.S. Software Engineering** — University of Texas at El Paso<br>
+In progress · Expected December 2027<br>
 Coursework: Machine Learning, Software Construction, Software Project Management, Architecture, Requirements
 
-**Post-Baccalaureate, College of Engineering** — University of Texas at El Paso
+**Post-Baccalaureate, College of Engineering** — University of Texas at El Paso<br>
 January 2023 - July 2024 · Computer science coursework
 
-**B.S. Microbiology** — University of Texas at El Paso
+**B.S. Microbiology** — University of Texas at El Paso<br>
 Coursework: Virology, Epidemiology, Biochemistry, Pathology
 
 ### Recognition
