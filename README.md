@@ -44,11 +44,7 @@ alternative appears — a sunk-cost decision. Facing the choice early gave about
 (p = 0.018). Balanced accuracy 0.65 against a majority-class baseline of 0.50, on 35 held-out people. My
 half of a two-person study comparing the classifier with eight fine-tuned cybersecurity LLMs.
 
-**[Team 2 Engineering Project Management System](https://github.com/sergiogallegos/team2_epm_system)**<br>
-Planning Manager on a 7-person team building a project-tracking web app (React, NestJS, PostgreSQL).
-I co-wrote the software design documentation defining 63 interface contracts, the configuration management
-plan, the test plan behind 949 automated tests, and the bridging report linking requirements to the
-implemented design.
+
 
 ### Laboratory & Life Sciences
 
