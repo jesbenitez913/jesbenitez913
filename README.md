@@ -71,6 +71,7 @@ Coursework: Virology, Epidemiology, Biochemistry, Pathology
 ### Certifications
 
 - **Machine Learning Specialization** — DeepLearning.AI & Stanford Online, Andrew Ng, April 2026
+-  **Phlebotomy Certificate** — El Paso Community College, 2020
 
 ### Beyond Engineering
 
