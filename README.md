@@ -5,6 +5,7 @@
 
 ### About
 
+
 I'm a microbiologist turned software engineer, working on machine learning for healthcare. My background is in the lab — bacterial culturing, Western blots, ELISA — and I moved into software because I wanted to solve health problems with data instead of only at the bench.
 
 I'm currently pursuing an M.S. in Software Engineering at the University of Texas at El Paso, with expected graduation in December 2027.
@@ -21,7 +22,7 @@ I'm interested in work where biology and software meet: clinical and behavioral 
 
 ### Technical Background
 
-| Area | Technologies &amp; Experience |
+| Area | Technologies & Experience |
 |---|---|
 | Primary languages | Python, Java |
 | Machine learning | scikit-learn, TensorFlow, statsmodels |
@@ -29,9 +30,27 @@ I'm interested in work where biology and software meet: clinical and behavioral 
 | Evaluation | Balanced accuracy, ROC-AUC, precision/recall/specificity, Cohen's kappa, confusion matrices, odds ratios with confidence intervals, silhouette, Adjusted Rand Index |
 | Mobile | Android Studio, Flutter (learning) |
 | Tools | Git, Google Colab, JupyterLab, VS Code, Spyder, Figma, Excel |
-| Team projects | React, NestJS, PostgreSQL |
+| Team projects (teammates' work) | React, NestJS, PostgreSQL; LLM fine-tuning with LoRA, QDoRA and Q-AdaLoRA |
 
-### Laboratory &amp; Life Sciences
+### Projects
+
+**[Unsupervised Clustering — Codabench Challenge](https://github.com/jesbenitez913/codabench-unsupervised-clustering)**<br>
+3rd of 45. Probe-feature removal, UMAP + Gaussian mixtures, and a consensus of 240 clusterings; k chosen
+by stability after the silhouette pointed to the wrong answer. Mean ARI 0.83.
+
+**Cyber Bias Detection with Machine Learning and LLMs**<br>
+Logistic regression predicting whether a person abandons a file download already in progress when a better
+alternative appears — a sunk-cost decision. Facing the choice early gave about 4.7x the odds of switching
+(p = 0.018). Balanced accuracy 0.65 against a majority-class baseline of 0.50, on 35 held-out people. My
+half of a two-person study comparing the classifier with eight fine-tuned cybersecurity LLMs.
+
+**[Team 2 Engineering Project Management System](https://github.com/sergiogallegos/team2_epm_system)**<br>
+Planning Manager on a 7-person team building a project-tracking web app (React, NestJS, PostgreSQL).
+I co-wrote the software design documentation defining 66 interface contracts, the configuration management
+plan, the test plan behind 949 automated tests, and the bridging report linking requirements to the
+implemented design.
+
+### Laboratory & Life Sciences
 
 My first training was in microbiology. As an undergraduate research assistant in Dr. Jianjun Sun's lab at UTEP (anthrax and TB research), I ran bacterial culturing, gel electrophoresis, Western blots, ELISA, and enzyme assays alongside PhD students, and handled protein expression and purification.
 
@@ -52,7 +71,7 @@ Coursework: Virology, Epidemiology, Biochemistry, Pathology
 ### Recognition
 
 - **3rd of 45** — Codabench ML Challenge, unsupervised learning (clustering, ARI 0.83), November 2026
-- **Machine Learning Specialization** — DeepLearning.AI &amp; Stanford Online, Andrew Ng, April 2026
+- **Machine Learning Specialization** — DeepLearning.AI & Stanford Online, Andrew Ng, April 2026
 
 ### Beyond Engineering
 
