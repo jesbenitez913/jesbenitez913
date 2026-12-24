@@ -2,9 +2,7 @@
 <p align="center"><b>Machine Learning &amp; Software Engineering · Healthcare</b></p>
 
 ---
-
 ### About
-
 
 I'm a microbiologist turned software engineer, working on machine learning for healthcare. My background is in the lab — bacterial culturing, Western blots, ELISA — and I moved into software because I wanted to solve health problems with data instead of only at the bench.
 
@@ -44,7 +42,12 @@ alternative appears — a sunk-cost decision. Facing the choice early gave about
 (p = 0.018). Balanced accuracy 0.65 against a majority-class baseline of 0.50, on 35 held-out people. My
 half of a two-person study comparing the classifier with eight fine-tuned cybersecurity LLMs.
 
-
+**[Team 2 Engineering Project Management System](https://github.com/sergiogallegos/team2_epm_system)**<br>
+Planning Manager on a 7-person team building a project-tracking web app (React, NestJS, PostgreSQL).
+I documented the sprint schedules across six milestones, wrote a share of the CRC cards the interface
+contracts were derived from, and reviewed the design and configuration-management documents against
+structured checklists — catching a CRC card for a class that did not exist, and contracts missing
+pre- or post-conditions. The system has 63 contracts, 108 test cases and 949 automated tests.
 
 ### Laboratory & Life Sciences
 
