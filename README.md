@@ -42,10 +42,11 @@ I'm interested in work where biology and software meet: clinical and behavioral 
 by stability after the silhouette pointed to the wrong answer. Mean ARI 0.83.
 
 **[Cyber Bias Detection with Machine Learning and LLMs](https://github.com/MuqaddamAaqilSheriff/Machine-Learning-Project-Cyber-Bias-Detection-with-Machine-Learning-and-LLMs-)**<br>
-Logistic regression predicting whether a person abandons a file download already in progress when a better
-alternative appears — a sunk-cost decision. Facing the choice early gave about 4.7x the odds of switching
-(p = 0.018). Balanced accuracy 0.65 against a majority-class baseline of 0.50, on 35 held-out people. My
-half of a two-person study comparing the classifier with eight fine-tuned cybersecurity LLMs.
+Logistic regression predicting whether a person downloads a suspicious file, based on when they saw a
+warning, their decision-making style, practical experience and decision time. Being warned early gave about
+4.7x the odds of downloading compared with a mid-way warning (p = 0.018). Balanced accuracy 0.65 against a
+majority-class baseline of 0.50, on 35 held-out people. My half of a two-person study comparing the
+classifier with eight fine-tuned cybersecurity LLMs.
 
 **[Team 2 Engineering Project Management System](https://github.com/sergiogallegos/team2_epm_system)**<br>
 A 7-person team delivered this project-tracking web app, with three members writing the React, NestJS
@@ -88,7 +89,7 @@ Coursework: Virology, Epidemiology, Biochemistry, Pathology
 
 From 2009 to 2017 I was on the pre-med track: microbiology degree, research in an anthrax and TB lab, community service, and the MCAT. I shadowed pediatric surgery in Ciudad Juarez and general practice in El Paso, TX. What stayed with me is how a clinician works - you plan before you act, reason through the evidence, and stay focused on the case in front of you to reach the right diagnosis and care for the patient. That is the same discipline I use now with data: form a hypothesis, test it properly, and don't accept the first answer that looks right.
 
-I went through the whole process over those years before deciding medicine wasn't the path I wanted. From 2018 to 2022 I kept taking university coursework and sat the GRE while I worked out what came next, then entered a post-baccalaureate program in the College of Engineering from Fall 2023 to Summer 2024 to build computer science foundations.
+I went through the whole process over those years before deciding medicine wasn't the path I wanted. From 2018 to 2022 I kept taking university coursework and sat the GRE while I worked out what came next, then entered a post-baccalaureate program in the College of Engineering to build computer science foundations, finishing in Summer 2024.
 
 What I kept is the part I liked most - the science, the data, and the problem-solving - and I went back to school for software engineering to work on health problems from a different direction.
 
